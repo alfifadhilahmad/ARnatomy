@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="brain-card" size="1.000000 0.709451" />
+    <ImageTarget name="revlungcard" size="1.000000 0.709451" />
+    <ImageTarget name="revheart-card" size="1.000000 0.709451" />
+  </Tracking>
+</QCARConfig>

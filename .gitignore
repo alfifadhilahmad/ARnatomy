@@ -1,0 +1,11 @@
+/[Ll]ibrary/
+/[ some_other_unneeded_paths ]
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Vv]Logs/
+/[Mm]emoryCaptures/
+*.cs.msh
+*.unitypackage
+.DS_Store
